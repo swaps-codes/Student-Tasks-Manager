@@ -1,0 +1,12 @@
+# Ignore personal database
+student_tasks.db
+
+# Ignore backup files
+main_backup.py
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore local environment files
+.env
